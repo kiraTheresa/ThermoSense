@@ -1,0 +1,11 @@
+{
+  "pages": [
+    "pages/home/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "ThermoSense",
+    "navigationBarBackgroundColor": "#f4f6fa",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f4f6fa"
+  }
+}

@@ -1,0 +1,28 @@
+/* Shared styles are defined in app.wxss. */
+/* Explicit dimensions override native button defaults. */
+.header .brand,
+.header .modes {
+  flex-shrink: 0;
+}
+.shell button {
+  margin: 0 !important;
+  padding: 0 !important;
+  min-width: 0 !important;
+}
+.shell .mode {
+  width: 124rpx !important;
+}
+.shell .step {
+  width: 66rpx !important;
+}
+.shell .choice {
+  width: 32% !important;
+}
+.shell .link {
+  width: auto !important;
+  padding: 10rpx 0 !important;
+}
+.shell .more,
+.shell .help {
+  width: 100% !important;
+}

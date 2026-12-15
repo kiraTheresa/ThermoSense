@@ -1,0 +1,20 @@
+
+> thermosense@1.0.0 test
+> node --test tests/*.test.js
+
+✔ PMV / PPD vs pythermalcomfort 4.8.1 (1.99175ms)
+✔ UTCI vs pythermalcomfort 4.8.1 (1.439959ms)
+✔ missing inputs, cold room, vapour pressure, 10 m wind range (0.396917ms)
+✔ comparison and restore, explicit estimates, 5°C RH sweep (1.280917ms)
+✔ parameter sweeps with actionable outputs and no nonfinite values (9.082542ms)
+✔ WeChat WCC + WCSC and compiled view interaction (21.890125ms)
+✔ every registered WeChat page has its config, script, markup and style (0.603833ms)
+✔ compact navigation follows edits and returns to product name (0.590292ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 70.402125

@@ -1,0 +1,206 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  font-size: clamp(13px, 4.26667vw, 18px);
+}
+body {
+  margin: 0;
+  background: linear-gradient(145deg, #e7f0f9, #f6f8fb 55%, #eef4fa);
+  min-height: 100vh;
+}
+.shell {
+  max-width: 540px;
+}
+.brand::after {
+  content: 'ThermoSense';
+  font:
+    600 0.8rem -apple-system,
+    sans-serif;
+  letter-spacing: 0;
+  margin-left: 0.5rem;
+}
+button {
+  cursor: pointer;
+  transition:
+    filter 0.2s,
+    transform 0.2s;
+}
+button:hover {
+  filter: brightness(0.9);
+}
+button:active {
+  transform: scale(0.96);
+}
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #226bc3;
+  outline-offset: 3px;
+}
+.slider {
+  appearance: none;
+  height: 2rem;
+  margin: 0 1rem;
+  cursor: pointer;
+  background: transparent;
+}
+.slider::-webkit-slider-runnable-track {
+  height: 0.32rem;
+  border-radius: 1rem;
+  background: linear-gradient(to right, #2677c9 var(--p), #e1e9f2 var(--p));
+}
+.slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 1.32rem;
+  height: 1.32rem;
+  margin-top: -0.5rem;
+  background: #fff;
+  border: 1px solid #bfd0e3;
+  box-shadow: 0 2px 6px #14304f35;
+  border-radius: 50%;
+}
+.slider::-moz-range-track {
+  height: 0.32rem;
+  border-radius: 1rem;
+  background: linear-gradient(to right, #2677c9 var(--p), #e1e9f2 var(--p));
+}
+.slider::-moz-range-thumb {
+  width: 1.32rem;
+  height: 1.32rem;
+  background: white;
+  border: 1px solid #bfd0e3;
+  border-radius: 50%;
+}
+.scenery {
+  transition: opacity 0.35s;
+}
+.hidden {
+  display: none;
+}
+.more {
+  margin-top: 0.3rem;
+}
+@media (min-width: 820px) {
+  html {
+    font-size: 16px;
+  }
+  .shell {
+    max-width: 1056px;
+    padding: 1.8rem 2.5rem;
+  }
+  .columns {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 1.4rem;
+    align-items: start;
+  }
+  .left {
+    position: sticky;
+    top: 1.5rem;
+  }
+  .header {
+    height: 5.6rem;
+  }
+  .brand {
+    font-size: 1.6rem;
+  }
+  .brand::after {
+    font-size: 1.1rem;
+  }
+  .logo {
+    width: 2.4rem;
+    height: 2.4rem;
+  }
+  .orb {
+    left: 0.9rem;
+    top: 0.43rem;
+  }
+  .wave {
+    top: 1.23rem;
+    width: 3.5rem;
+  }
+  .mode {
+    line-height: 2.25rem;
+    width: 5rem;
+    font-size: 0.98rem;
+  }
+  .hero .headline {
+    font-size: 3rem;
+  }
+  .kicker,
+  .hero .stat,
+  .small,
+  .footer {
+    font-size: 0.88rem;
+  }
+  .score {
+    font-size: 1.15rem;
+  }
+  .strong,
+  .label,
+  .value {
+    font-size: 1.08rem;
+  }
+  .section {
+    font-size: 1.25rem;
+  }
+  .link,
+  .desc,
+  .more,
+  .help {
+    font-size: 0.97rem;
+  }
+  .card {
+    border-radius: 1.55rem;
+    margin-bottom: 1.3rem;
+    box-shadow: 0 0.6rem 2.6rem #224e7610;
+  }
+  .advice,
+  .explain,
+  .right {
+    padding: 1.35rem 1.6rem;
+  }
+  .field {
+    margin-top: 1.15rem;
+  }
+  .assume {
+    min-height: 2.8rem;
+  }
+  .adjust {
+    height: 2.5rem;
+  }
+  .more {
+    line-height: 3rem;
+  }
+}
+@media (max-width: 365px) {
+  .brand::after {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
+.summaryBar {
+  position: fixed;
+  top: 0.7rem;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 2rem;
+  background: #10365a;
+  color: white;
+  padding: 0.7rem 1.2rem;
+  box-shadow: 0 0.2rem 0.8rem #132b4433;
+  font-weight: 600;
+  z-index: 4;
+}
+.summaryBar:active {
+  transform: translateX(-50%);
+}
+@media (min-width: 820px) {
+  .summaryBar {
+    display: none;
+  }
+}

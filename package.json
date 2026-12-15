@@ -1,0 +1,13 @@
+{
+  "name": "thermosense",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node tools/build.js",
+    "test": "node --test tests/*.test.js",
+    "browser": "swift tools/Preview.swift"
+  },
+  "devDependencies": {
+    "prettier": "3.6.2"
+  }
+}

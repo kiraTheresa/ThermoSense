@@ -1,0 +1,49 @@
+
+> thermosense@1.0.0 browser
+> swift tools/Preview.swift
+
+390 偏冷 PMV  -1.05
+390 气温很低 PMV  暂不估算
+390 舒适 PMV  -0.42
+390 寒冷 UTCI  -1.7°C
+390 寒冷 UTCI  -3.4°C
+390 寒冷 UTCI  -0.5°C
+390 微冷 UTCI  5.8°C
+390 气温很高 PMV  暂不估算
+390 舒适 PMV  -0.10
+390 偏冷 PMV  -0.93
+OK 390
+1280 偏冷 PMV  -1.05
+1280 气温很低 PMV  暂不估算
+1280 舒适 PMV  -0.42
+1280 寒冷 UTCI  -1.7°C
+1280 寒冷 UTCI  -3.4°C
+1280 寒冷 UTCI  -0.5°C
+1280 微冷 UTCI  5.8°C
+1280 气温很高 PMV  暂不估算
+1280 舒适 PMV  -0.10
+1280 偏冷 PMV  -0.93
+OK 1280
+320 偏冷 PMV  -1.05
+320 气温很低 PMV  暂不估算
+320 舒适 PMV  -0.42
+320 寒冷 UTCI  -1.7°C
+320 寒冷 UTCI  -3.4°C
+320 寒冷 UTCI  -0.5°C
+320 微冷 UTCI  5.8°C
+320 气温很高 PMV  暂不估算
+320 舒适 PMV  -0.10
+320 偏冷 PMV  -0.93
+OK 320
+820 偏冷 PMV  -1.05
+820 气温很低 PMV  暂不估算
+820 舒适 PMV  -0.42
+820 寒冷 UTCI  -1.7°C
+820 寒冷 UTCI  -3.4°C
+820 寒冷 UTCI  -0.5°C
+820 微冷 UTCI  5.8°C
+820 气温很高 PMV  暂不估算
+820 舒适 PMV  -0.10
+820 偏冷 PMV  -0.93
+OK 820
+WebKit: all checks passed

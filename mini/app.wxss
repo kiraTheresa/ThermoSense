@@ -1,0 +1,285 @@
+page {
+  background: #f4f6fa;
+  color: #142b42;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  font-size: 28rpx;
+}
+button {
+  width: auto;
+  font: inherit;
+  color: inherit;
+  line-height: 1.35;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  margin: 0;
+  padding: 0;
+  display: block;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+button::after {
+  border: none;
+}
+.shell {
+  padding: 0 30rpx 50rpx;
+  max-width: 1020px;
+  margin: auto;
+}
+.row,
+.brand {
+  display: flex;
+  align-items: center;
+}
+.header,
+.between {
+  justify-content: space-between;
+}
+.header {
+  height: 128rpx;
+}
+.brand {
+  font-size: 38rpx;
+  font-weight: 700;
+  letter-spacing: 2rpx;
+}
+.logo {
+  width: 60rpx;
+  height: 60rpx;
+  position: relative;
+  background: #163c68;
+  overflow: hidden;
+  border-radius: 20rpx;
+  margin-right: 16rpx;
+}
+.orb {
+  position: absolute;
+  top: 10rpx;
+  left: 20rpx;
+  background: #ffbd72;
+  width: 25rpx;
+  height: 25rpx;
+  border-radius: 50%;
+}
+.wave {
+  position: absolute;
+  width: 72rpx;
+  height: 43rpx;
+  left: -19rpx;
+  top: 30rpx;
+  transform: rotate(18deg);
+  border-radius: 50%;
+  background: #b4dfff;
+  border-top: 4rpx solid white;
+}
+.modes {
+  padding: 6rpx;
+  background: #e6ebf2;
+  border-radius: 50rpx;
+}
+.mode {
+  font-size: 27rpx;
+  border-radius: 46rpx;
+  color: #516479;
+  width: 124rpx;
+  line-height: 62rpx;
+}
+.selected {
+  background: #fff;
+  box-shadow: 0 3rpx 8rpx #21395512;
+  color: #112d4b;
+  font-weight: 600;
+}
+.card {
+  background: #fff;
+  border-radius: 40rpx;
+  overflow: hidden;
+  margin-bottom: 24rpx;
+  box-shadow: 0 6rpx 24rpx #123d6708;
+}
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding-top: 55.55%;
+}
+.scenery {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+.copy {
+  position: absolute;
+  left: 6.5%;
+  top: 8%;
+  color: #0c345d;
+}
+.hot .copy {
+  color: #682c21;
+}
+.mild .copy {
+  color: #103f40;
+}
+.kicker {
+  font-weight: 500;
+  letter-spacing: 2rpx;
+  font-size: 26rpx;
+}
+.headline {
+  font-size: 62rpx;
+  font-weight: 650;
+  line-height: 1.36;
+  margin: 8rpx 0;
+}
+.score {
+  font-family: "Helvetica Neue", sans-serif;
+  font-size: 30rpx;
+  font-weight: 600;
+  letter-spacing: 1rpx;
+}
+.stat {
+  font-size: 22rpx;
+  margin-top: 5rpx;
+}
+.advice,
+.explain,
+.right {
+  padding: 30rpx 36rpx;
+}
+.hintIcon {
+  width: 70rpx;
+  line-height: 70rpx;
+  text-align: center;
+  background: #fff1e4;
+  color: #c55914;
+  font-size: 40rpx;
+  border-radius: 50%;
+  margin-right: 22rpx;
+  flex-shrink: 0;
+}
+.strong {
+  font-size: 31rpx;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.small,
+.footer {
+  font-size: 24rpx;
+  line-height: 1.6;
+  color: #5a6d80;
+}
+.small {
+  margin-top: 6rpx;
+}
+.link {
+  color: #1562a8;
+  font-weight: 500;
+  font-size: 26rpx;
+  padding: 10rpx 0;
+}
+.desc {
+  font-size: 27rpx;
+  color: #425871;
+  line-height: 1.65;
+  margin-top: 10rpx;
+}
+.compare {
+  background: #f1f6fc;
+  border-radius: 20rpx;
+  padding: 22rpx;
+  margin-top: 18rpx;
+}
+.compare .strong,
+.delta {
+  font-size: 26rpx;
+  font-weight: 600;
+}
+.compare .link {
+  margin-top: 8rpx;
+}
+.section {
+  font-size: 34rpx;
+}
+.reset {
+  color: #52687e;
+}
+.assume {
+  min-height: 40rpx;
+}
+.field {
+  margin-top: 26rpx;
+}
+.label {
+  font-size: 28rpx;
+  font-weight: 500;
+}
+.value,
+.delta {
+  color: #155d9f;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+.value {
+  font-size: 32rpx;
+}
+.adjust {
+  height: 78rpx;
+  justify-content: space-between;
+  margin-top: 6rpx;
+}
+.slider {
+  flex: 1;
+  min-width: 0;
+  margin: 0 32rpx;
+}
+.step {
+  flex-shrink: 0;
+  width: 66rpx;
+  height: 66rpx;
+  line-height: 64rpx;
+  border-radius: 50%;
+  background: #f0f4f8;
+  font-size: 36rpx;
+  color: #34506b;
+}
+.options {
+  margin: 16rpx 0;
+  justify-content: space-between;
+}
+.choice {
+  width: 32%;
+  background: #f1f5f9;
+  border-radius: 14rpx;
+  line-height: 70rpx;
+  font-size: 26rpx;
+}
+.on {
+  background: #194f88;
+  color: white;
+}
+.context {
+  margin: 20rpx 0 24rpx;
+}
+.more,
+.help {
+  font-size: 27rpx;
+  width: 100%;
+  line-height: 80rpx;
+  color: #204e7c;
+}
+.more {
+  background: #edf5fc;
+  border-radius: 18rpx;
+  font-weight: 500;
+}
+.help {
+  color: #465f77;
+}
+.note {
+  padding: 0 16rpx 20rpx;
+}
+.footer {
+  text-align: center;
+  font-size: 22rpx;
+}

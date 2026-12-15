@@ -1,0 +1,52 @@
+<view class="shell {{tone}}">
+ <view class="header row">
+  <view class="brand"><view class="logo"><view class="orb"></view><view class="wave"></view></view>知温</view>
+  <view class="modes row"><button id="indoor" class="mode {{out?'':'selected'}}" data-key="in" bindtap="tap">室内</button><button id="outdoor" class="mode {{out?'selected':''}}" data-key="out" bindtap="tap">室外</button></view>
+ </view>
+ <view class="columns">
+ <view class="left">
+ <view class="card">
+  <view class="hero">
+   <image class="scenery" src="/art/{{tone}}.jpg" mode="scaleToFill"/>
+   <view class="copy">
+    <view class="kicker">{{summary}} {{example?' · 示例':''}}</view>
+    <view class="headline">{{title}}</view>
+    <view class="score">{{score}}</view>
+    <view class="stat">{{stat}}</view>
+   </view>
+  </view>
+  <view class="advice row"><view class="hintIcon">✳</view><view class="body"><view class="strong">{{tip}}</view><view class="small">{{detail}}</view></view></view>
+ </view>
+ <view class="card explain">
+  <view class="row between"><view class="strong">为什么？</view><button class="link" data-key="pin" id="pin" bindtap="tap">{{pinned?'结束对比':'＋ 固定对比'}}</button></view>
+  <view class="desc">{{why}}</view>
+  <view class="compare" wx:if="{{pinned}}">
+   <view class="row between"><view class="strong">原 {{before}}</view><view class="delta">{{delta}}</view></view>
+   <view class="small">{{diff}}</view>
+   <button class="link" data-key="restore" bindtap="tap" id="restore">回到原值</button>
+  </view>
+ </view>
+ </view>
+ <view class="right card">
+  <view class="row between"><view class="strong section">环境参数</view><button class="link reset" id="reset" data-key="reset" bindtap="tap">恢复示例</button></view>
+  <view class="small assume">{{assumption}}</view>
+  <block wx:for="{{fs}}" wx:key="key">
+   <view wx:if="{{!item.hidden}}" class="field">
+    <view class="row between"><view class="label">{{item.name}}</view><view class="value">{{item.text}}</view></view>
+    <view wx:if="{{!item.labels}}" class="row adjust">
+     <button class="step" aria-label="减少{{item.name}}" data-key="{{item.key}}" data-by="-1" bindtap="tap">−</button>
+     <slider class="slider" min="0" max="{{item.count}}" step="1" block-size="20" value="{{item.pos}}" activeColor="#2571be" backgroundColor="#e3ebf3" data-key="{{item.key}}" bindchange="slide" bindchanging="slide"/>
+     <button class="step" aria-label="增加{{item.name}}" data-key="{{item.key}}" data-by="1" bindtap="tap">＋</button>
+    </view>
+    <view wx:else class="options row"><button wx:for="{{item.labels}}" wx:for-item="label" wx:key="*this" class="choice {{index===item.index?'on':''}}" data-key="{{item.key}}" data-pos="{{index}}" bindtap="tap">{{label}}</button></view>
+    <view class="small" wx:if="{{item.key==='d'}}">{{tr}}</view>
+   </view>
+  </block>
+  <view class="small context">{{context}}</view>
+  <button class="more" id="more" bindtap="tap" data-key="show">{{show?'收起详细参数  −':out?'调整辐射温差  ＋':'调整辐射、衣着和活动  ＋'}}</button>
+ </view>
+ </view>
+ <button class="help" id="help" data-key="help" bindtap="tap">{{model}} 计算说明与适用范围 {{help?'−':'＋'}}</button>
+ <view wx:if="{{help}}" class="desc note">{{boundary}} 采用 pythermalcomfort 4.8.1 对照验证。模型仅供环境参考，无法判断个人健康状况。</view>
+ <view class="footer">感到明显不适时，优先离开当前环境并及时求助。</view>
+</view>
