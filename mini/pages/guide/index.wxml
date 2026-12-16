@@ -1,0 +1,55 @@
+<view class="winter">
+ <view class="bar spread">
+  <view class="wordmark"><view class="flame">✳</view>知温<text class="latin">ThermoSense</text></view>
+  <button class="sub" data-key="calc" bindtap="tap">体感计算器  ↗</button>
+ </view>
+ <view class="layout">
+ <view class="painting">
+  <image src="/art/{{art}}.jpg" mode="aspectFill" class="picture"/>
+  <view class="shade"></view>
+  <view class="lines"><view class="upper">冬 日 保 暖 指 南</view><view>{{lead}}</view><view>{{headline}}</view></view>
+  <button class="report" data-key="scene" data-i="2" bindtap="tap" wx:if="{{!out}}">
+   <view class="reportSmall">{{city}} · {{kind}} · {{stamp}}</view>
+   <view class="reportBig">{{weather.title}}　{{weather.compare}}  ›</view>
+  </button>
+ </view>
+ <view class="content">
+  <view class="tabs">
+   <button wx:for="{{names}}" wx:key="*this" class="tab {{index===scene?'tabOn':''}}" data-key="scene" data-i="{{index}}" bindtap="tap">{{item}}</button>
+  </view>
+  <view wx:if="{{out}}" class="forecast">
+   <view class="spread"><button data-key="choose" class="city" bindtap="tap">{{city}} ﹀</button><view class="quiet">{{kind}} · {{stamp}}</view></view>
+   <view wx:if="{{choose}}" class="cityGrid"><button wx:for="{{cities}}" wx:key="*this" class="cityBtn {{cityIndex===index?'chosen':''}}" data-key="city" data-i="{{index}}" bindtap="tap">{{item}}</button></view>
+   <view class="dataPrimary">{{weather.title}}</view>
+   <view class="versus">{{weather.compare}}</view>
+   <view class="prose">{{weather.expl}}</view>
+   <view class="prose">{{weather.estimate}}。</view>
+   <view class="quiet">{{weather.wind}}</view>
+   <view class="weatherTip">{{weather.advice}}</view>
+   <view class="spread provenance"><view class="quiet">Open-Meteo · 仅查询所选城市</view><button class="update" data-key="refresh" bindtap="tap">{{loading?'更新中…':'更新天气 ↻'}}</button></view>
+   <view class="warning" wx:if="{{fail}}">更新失败，保留上方时间的数据。出门前请查当地最新预报。</view>
+  </view>
+  <view class="question">{{prompt}}</view>
+  <view class="feelings">
+   <button wx:for="{{choices}}" wx:key="*this" class="feel {{index===choice?'chosen':''}} {{index===4?'fine':''}}" data-key="feel" data-i="{{index}}" bindtap="tap">{{item}}</button>
+  </view>
+  <view class="result {{alert?'urgent':''}}" wx:if="{{answer}}">
+   <view class="caption">{{tag}}</view>
+   <view class="instruction">{{title}}</view><view class="prose">{{body}}</view>
+   <view class="feedback" wx:if="{{feedback}}"><button class="solid" data-key="better" bindtap="tap">暖和些了</button><button class="secondary" data-key="next" bindtap="tap">还是冷  →</button></view>
+   <button wx:if="{{done}}" class="update" data-key="again" bindtap="tap">重新选择  ↺</button>
+  </view>
+  <view class="room" wx:if="{{!out}}">
+   <view class="spread"><view class="quiet">{{brief}}</view><button class="update" data-key="edit" bindtap="tap">{{roomLabel}}  {{edit?'−':'＋'}}</button></view>
+   <view wx:if="{{edit}}" class="controls">
+    <view class="spread"><view>温度计读数</view><view class="reading">{{n}}°C</view></view>
+    <slider class="meter" value="{{n}}" min="-10" max="45" step="1" activeColor="#ad4c27" backgroundColor="#dedad0" block-size="21" bindchanging="slide" bindchange="slide"/>
+    <view class="spread"><button data-key="clear" class="sub" bindtap="tap">不填室温</button><button class="solid" data-key="save" bindtap="tap">使用这个读数</button></view>
+   </view>
+  </view>
+  <view class="safety" wx:if="{{answer}}">{{danger}}</view>
+  <button class="method spread" data-key="more" bindtap="tap"><text>{{out?'怎么看这组天气数据？':'为什么同样的室温，有人觉得冷？'}}</text><text>{{more?'−':'＋'}}</text></button>
+  <view class="quiet explain2" wx:if="{{more}}">{{expanded}}</view>
+ </view>
+ </view>
+</view>

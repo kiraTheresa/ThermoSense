@@ -1,0 +1,301 @@
+page {
+  background: #fcf9f2;
+}
+.winter {
+  color: #242b39;
+  background: #fcf9f2;
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 28rpx;
+  min-height: 100vh;
+}
+.winter button {
+  font: inherit;
+  color: inherit;
+  line-height: 1.4;
+  white-space: normal;
+  background: none;
+  border: 0;
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  box-sizing: border-box;
+}
+.winter button::after {
+  border: none;
+}
+.spread,
+.wordmark,
+.tabs,
+.feedback,
+.feelings,
+.cityGrid {
+  display: flex;
+  align-items: center;
+}
+.spread {
+  justify-content: space-between;
+}
+.bar {
+  height: 109rpx;
+  padding: 0 38rpx;
+}
+.wordmark {
+  font-weight: 650;
+  font-size: 35rpx;
+  letter-spacing: 2rpx;
+}
+.flame {
+  color: #b94720;
+  font-size: 54rpx;
+  margin-right: 12rpx;
+  line-height: 1;
+}
+.latin {
+  font-size: 25rpx;
+  margin-left: 12rpx;
+  letter-spacing: 0;
+  font-weight: 550;
+}
+.winter .sub {
+  color: #555862;
+  font-size: 25rpx;
+  padding: 14rpx 0;
+}
+.painting {
+  height: 442rpx;
+  position: relative;
+  overflow: hidden;
+  background: #132037;
+}
+.picture,
+.shade {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.shade {
+  background:
+    linear-gradient(90deg, #08162b66, transparent 85%),
+    linear-gradient(0deg, #08142bef, transparent 45%);
+}
+.lines {
+  position: absolute;
+  left: 40rpx;
+  top: 43rpx;
+  color: #fff9e8;
+  font-size: 54rpx;
+  font-weight: 600;
+  line-height: 1.32;
+  letter-spacing: 1rpx;
+}
+.upper {
+  color: #ffcb92;
+  letter-spacing: 3rpx;
+  font-size: 21rpx;
+  margin-bottom: 22rpx;
+}
+.winter .report {
+  position: absolute;
+  text-align: left;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 25rpx 40rpx 32rpx;
+  color: #fff;
+}
+.reportSmall {
+  font-size: 22rpx;
+  color: #e3e5eb;
+  letter-spacing: 1rpx;
+}
+.reportBig {
+  font-size: 27rpx;
+  margin-top: 7rpx;
+  font-weight: 500;
+}
+.content {
+  padding: 0 40rpx 42rpx;
+}
+.tabs {
+  border-bottom: 1px solid #ddd8cf;
+  justify-content: space-between;
+}
+.winter .tab {
+  padding: 30rpx 0 25rpx;
+  color: #63666e;
+  font-size: 29rpx;
+  border-bottom: 5rpx solid transparent;
+}
+.winter .tabOn {
+  color: #a83e18;
+  font-weight: 600;
+  border-color: #c54d1e;
+}
+.question {
+  font-size: 40rpx;
+  font-weight: 600;
+  margin: 44rpx 0 24rpx;
+  letter-spacing: -1rpx;
+}
+.feelings,
+.cityGrid {
+  flex-wrap: wrap;
+  gap: 15rpx;
+}
+.winter .feel,
+.winter .cityBtn {
+  width: calc(50% - 8rpx);
+  background: #f1ede5;
+  line-height: 84rpx;
+  border-radius: 18rpx;
+  font-weight: 500;
+}
+.winter .fine {
+  width: 100%;
+  border: 1px solid #e1dcd2;
+  background: transparent;
+  line-height: 70rpx;
+  font-size: 27rpx;
+}
+.winter .chosen {
+  background: #20334c;
+  color: white;
+  border-color: #20334c;
+}
+.winter .cityBtn {
+  width: calc(20% - 13rpx);
+  font-size: 25rpx;
+  line-height: 62rpx;
+  border-radius: 13rpx;
+}
+.result {
+  margin-top: 32rpx;
+  padding: 28rpx 30rpx 30rpx;
+  border-left: 6rpx solid #db7d48;
+  background: #f9eddd;
+}
+.urgent {
+  background: #ffe4d5;
+  border-color: #a22d0c;
+}
+.caption,
+.versus {
+  color: #a84019;
+  font-size: 25rpx;
+  font-weight: 600;
+}
+.instruction {
+  font-size: 37rpx;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 10rpx 0 8rpx;
+}
+.prose {
+  font-size: 28rpx;
+  line-height: 1.66;
+  color: #3f444c;
+}
+.feedback {
+  gap: 34rpx;
+  margin-top: 24rpx;
+}
+.winter .solid,
+.winter .secondary {
+  font-weight: 550;
+  font-size: 27rpx;
+  line-height: 71rpx;
+}
+.winter .solid {
+  padding: 0 32rpx;
+  background: #a9421e;
+  color: white;
+  border-radius: 35rpx;
+}
+.winter .secondary,
+.winter .update {
+  color: #9f3b16;
+}
+.winter .update {
+  flex-shrink: 0;
+  font-size: 26rpx;
+  font-weight: 600;
+  padding: 16rpx 0;
+}
+.room {
+  padding: 22rpx 0 17rpx;
+}
+.room .quiet {
+  max-width: 68%;
+}
+.quiet,
+.safety,
+.warning {
+  font-size: 24rpx;
+  line-height: 1.6;
+  color: #64656a;
+}
+.safety {
+  padding: 14rpx 0 30rpx;
+}
+.controls {
+  padding: 20rpx 0;
+}
+.reading {
+  font-size: 36rpx;
+  font-weight: 600;
+}
+.meter {
+  margin: 30rpx;
+}
+.winter .method {
+  display: flex;
+  border-top: 1px solid #dfd9ce;
+  width: 100%;
+  font-size: 25rpx;
+  text-align: left;
+  padding: 26rpx 0;
+  color: #52555a;
+}
+.forecast {
+  padding-top: 23rpx;
+  border-bottom: 1px solid #ddd8cf;
+  padding-bottom: 10rpx;
+}
+.winter .city {
+  font-size: 29rpx;
+  font-weight: 600;
+  padding: 10rpx 0;
+}
+.cityGrid {
+  margin: 18rpx 0;
+}
+.dataPrimary {
+  font-size: 42rpx;
+  font-weight: 600;
+  margin: 10rpx 0 4rpx;
+}
+.versus {
+  font-size: 32rpx;
+  margin-bottom: 14rpx;
+}
+.provenance {
+  margin-top: 9rpx;
+}
+.warning {
+  color: #963714;
+  padding-bottom: 16rpx;
+}
+.weatherTip {
+  border-left: 5rpx solid #c96336;
+  padding-left: 18rpx;
+  margin: 20rpx 0 10rpx;
+  font-size: 28rpx;
+  font-weight: 550;
+  line-height: 1.55;
+}
+.content .method {
+  margin-top: 15rpx;
+}

@@ -1,0 +1,26 @@
+
+> thermosense@1.0.0 test
+> node --test tests/*.test.js
+
+✔ Hangzhou at 18:00 and local clinical boundaries stay separate (2.068542ms)
+✔ each choice has a path and each scene retains its own answers (2.077583ms)
+✔ missing or stale responses cannot overwrite the displayed weather (1.0385ms)
+✔ ten calendar sets, leap year, bounds, no missing values (0.360166ms)
+✔ WeChat compilers render the real page and dispatch choice and follow-up (16.890541ms)
+✔ one room, two responses and no fabricated sensor readings (0.282208ms)
+✔ PMV / PPD vs pythermalcomfort 4.8.1 (2.426ms)
+✔ UTCI vs pythermalcomfort 4.8.1 (1.162917ms)
+✔ missing inputs, cold room, vapour pressure, 10 m wind range (0.364125ms)
+✔ comparison and restore, explicit estimates, 5°C RH sweep (1.48875ms)
+✔ parameter sweeps with actionable outputs and no nonfinite values (9.992416ms)
+✔ WeChat WCC + WCSC and compiled view interaction (26.968541ms)
+✔ every registered WeChat page has its config, script, markup and style (0.831042ms)
+✔ compact navigation follows edits and returns to product name (0.288583ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 81.970959

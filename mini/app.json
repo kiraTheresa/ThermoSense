@@ -1,5 +1,6 @@
 {
   "pages": [
+    "pages/guide/index",
     "pages/home/index"
   ],
   "window": {
